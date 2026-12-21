@@ -3,17 +3,13 @@
 from __future__ import annotations
 
 import io
-import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
-
-from training.download_sample import (  # noqa: E402
+from training.download_sample import (
     destination_for_record,
     process_one_image,
     select_sample_records,

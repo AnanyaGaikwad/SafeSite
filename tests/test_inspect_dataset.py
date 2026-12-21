@@ -3,15 +3,9 @@
 from __future__ import annotations
 
 import json
-import sys
 import unittest
-from pathlib import Path
 
-# Allow importing from training/ without installing a package.
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
-
-from training.inspect_dataset import (  # noqa: E402
+from training.inspect_dataset import (
     audit,
     extract_boxes,
     format_report,

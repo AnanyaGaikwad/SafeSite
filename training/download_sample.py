@@ -33,11 +33,11 @@ PROJECT_ROOT = _TRAINING_DIR.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-import inspect_dataset  # noqa: E402
-
-DEFAULT_NDJSON = inspect_dataset.DEFAULT_NDJSON
-partition_records = inspect_dataset.partition_records
-read_ndjson_lines = inspect_dataset.read_ndjson_lines
+from training.inspect_dataset import (  # noqa: E402
+    DEFAULT_NDJSON,
+    partition_records,
+    read_ndjson_lines,
+)
 
 # ---------------------------------------------------------------------------
 # Defaults
